@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+*.env
+salary.db
+backend/salary.db
+
+# Node
+node_modules/
+frontend/node_modules/
+/dist
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+``
